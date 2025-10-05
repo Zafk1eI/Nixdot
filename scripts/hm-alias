@@ -1,0 +1,1 @@
+alias hm-switch="find ~ -name '*.backup' -delete && home-manager switch -b backup"
